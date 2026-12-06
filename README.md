@@ -2,7 +2,7 @@
 
 **Machine Learning-Based Routing Congestion and Thermal Hotspot Prediction with Placement Optimization for VLSI Physical Design**
 
-🌐 **Project website:** _coming soon_ &nbsp;·&nbsp; 🖥️ **Live demo:** _coming soon_ &nbsp;·&nbsp; 📄 **Reports:** [docs/](docs/)
+🌐 **Project website:** [ic-insight.github.io/ic-insight](https://ic-insight.github.io/ic-insight/) &nbsp;·&nbsp; 🖥️ **Live demo:** _coming soon_ &nbsp;·&nbsp; 📄 **Reports:** [docs/](docs/)
 
 TOBB University of Economics and Technology (TOBB ETÜ), Department of Computer Engineering
 BİL/YAP 495–496 Graduation Project, 2026–2027
@@ -41,7 +41,7 @@ Data: CircuitNet-N14 (primary), N28 (fallback); OpenROAD-flow-scripts (ORFS) des
 | Analysis Report | [docs/analysis](docs/analysis/) |
 | PKE Plan | [docs/pke-plan](docs/pke-plan/) |
 | High-Level Design Report | [docs/high-level-design](docs/high-level-design/) |
-| Project Website | [docs/website](docs/website/) |
+| Project Website | [ic-insight.github.io/ic-insight](https://ic-insight.github.io/ic-insight/) ([docs/website](docs/website/)) |
 
 ## Repository structure
 
