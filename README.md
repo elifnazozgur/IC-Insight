@@ -2,7 +2,7 @@
 
 **Machine Learning-Based Routing Congestion and Thermal Hotspot Prediction with Placement Optimization for VLSI Physical Design**
 
-🌐 **Project website:** _coming soon_ &nbsp;·&nbsp; 🖥️ **Live demo:** _coming soon_ &nbsp;·&nbsp; 📄 **Reports:** [docs/](docs/)
+🌐 **Project website:** [ic-insight.github.io/ic-insight](https://ic-insight.github.io/ic-insight/) &nbsp;·&nbsp; 🖥️ **Live demo:** _coming soon_ &nbsp;·&nbsp; 📄 **Reports:** [docs/](docs/)
 
 TOBB University of Economics and Technology (TOBB ETÜ), Department of Computer Engineering
 BİL/YAP 495–496 Graduation Project, 2026–2027
