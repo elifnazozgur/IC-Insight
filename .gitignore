@@ -218,3 +218,27 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ---- IC Insight ----
+# Local data cache (CircuitNet is never committed; see data/README.md)
+data/*
+!data/README.md
+# Run folders, checkpoints and large artifacts
+runs/
+checkpoints/
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.tar.gz
+# Notebook checkpoints and secrets
+.ipynb_checkpoints/
+*.env
+.streamlit/secrets.toml
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

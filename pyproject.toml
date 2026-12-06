@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ic-insight"
+version = "0.0.0"
+description = "ML-based routing congestion and thermal hotspot prediction with placement optimization for VLSI physical design"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = []  # pinned in BİL 496
+
+[tool.setuptools.packages.find]
+where = ["src"]
